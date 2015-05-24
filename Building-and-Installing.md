@@ -9,14 +9,18 @@ Make sure to also install the development packages for `libxml2` and `libcurl`.
 *Note:* If using Ubuntu, make sure to use the OpenSSL package, i.e. *libcurl4-openssl-dev*, as there are problems with the gnutls package verifying the server's certificate.
 
 # Checking out the source / Extracting the archive
- * Switch to a directory where you want to check out the source
+Change to a directory where you want to check out the source
+
  * `git clone https://github.com/awelzel/libifmap2c.git`
  * `cd libifmap2c/libifmap2c`
-Alternatively you can download the archive and extract it:
+
+Alternatively you can download the archive and extract it
+
  * `tar xvf libifmap2c-<version>.tar.gz`
  * `cd libifmap2c-<version>`
 
 # Building
+ * `mkdir build`
  * `cd build`
  * `cmake ../`
  * `make`
