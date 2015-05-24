@@ -4,8 +4,8 @@ libifmap2c is a library written in C++ library to communicate with IF-MAP 2.0 se
 
 ## Features
 * Easy to write simple IF-MAP 2.0 Clients
-* SSRC and ARC channels as objects, e.g. ssrc->newSession() / arc->poll()
-* Uses exceptions for IF-MAP ErrorResult (SSRC/ARC) and EndSessionResult (ARC)
+* SSRC and ARC channels as objects, e.g. `ssrc->newSession()` / `arc->poll()`
+* Uses exceptions for IF-MAP `ErrorResult` (SSRC/ARC) and `EndSessionResult` (ARC)
 * No heavy dependencies (based on [libxml2](http://xmlsoft.org/) and [libcurl](http://curl.haxx.se/libcurl/))
 * Supports basic and certificate-based authentication 
 
