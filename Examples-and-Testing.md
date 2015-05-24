@@ -5,7 +5,9 @@ If you have checked out the source as [described](Building-and-Installing), you'
 
 # Building
 The building process is the same as for the library:
- * `cd libifmap2c-examples/build`
+
+ * `mkdir build`
+ * `cd build`
  * `cmake ../`
  * `make`
 
